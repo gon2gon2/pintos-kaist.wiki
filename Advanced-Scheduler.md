@@ -11,7 +11,7 @@
     - 각 큐마다의 스케줄링 알고리즘(높은 우선순위는 짧은 time quantum의 RR,가장 낮은 우선순위는 FCFS)
     - 어떤 프로세스를 상향/하향 시켜줄 것인가.
     - 프로세스가 service가 필요할 때 어떤 큐에 넣어줄지에 대한 방법
-
+- 가장 일반적인 알고리즘이기도 하다.
 ### 4.4BSD scheduler
 - [scheduling metrics](https://github.com/gon2gon2/pintos-kaist/wiki/scheduling-metrics) 중 average response time 를 줄이기 위한 스케줄러
 - 

@@ -14,5 +14,5 @@
 - 가장 일반적인 CPU 스케줄러이지만, 설정할 파라미터가 많아 가장 복잡하다.
 ### 4.4BSD scheduler
 - [scheduling metrics](https://github.com/gon2gon2/pintos-kaist/wiki/scheduling-metrics) 중 average response time 를 줄이기 위한 스케줄러
-- 
+- niceness
 

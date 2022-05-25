@@ -1,4 +1,5 @@
 Welcome to the pintos-kaist wiki!
+- [Scheduling Algorithms](https://github.com/gon2gon2/pintos-kaist/wiki/Advanced-Scheduler)
 
 ## Project 1
 - [Alarm Clock](https://github.com/gon2gon2/pintos-kaist/wiki/Alarm-Clock)

@@ -17,3 +17,4 @@ Welcome to the gon2gon2's pintos wiki!
 - [Scheduling Algorithms](https://github.com/gon2gon2/pintos-kaist/wiki/Advanced-Scheduler)
 - [Scheduling Metrics](https://github.com/gon2gon2/pintos-kaist/wiki/scheduling-metrics)
 - [Synchronization](https://github.com/gon2gon2/pintos-kaist/wiki/Synchronization)
+- [Background](https://github.com/gon2gon2/pintos-kaist/wiki/Background-for-threads)

@@ -16,4 +16,4 @@ Welcome to the gon2gon2's pintos wiki!
 ## Appendix
 - [Scheduling Algorithms](https://github.com/gon2gon2/pintos-kaist/wiki/Advanced-Scheduler)
 - [Scheduling Metrics](https://github.com/gon2gon2/pintos-kaist/wiki/scheduling-metrics)
-- [Synchronization](/Synchronization)
+- [Synchronization](https://github.com/gon2gon2/pintos-kaist/wiki/Synchronization)

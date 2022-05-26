@@ -1,6 +1,5 @@
-Welcome to the pintos-kaist wiki!
-- [Scheduling Algorithms](https://github.com/gon2gon2/pintos-kaist/wiki/Advanced-Scheduler)
-- [Scheduling Metrics](https://github.com/gon2gon2/pintos-kaist/wiki/scheduling-metrics)
+Welcome to the gon2gon2's pintos wiki!
+
 
 ## Project 1
 - [Alarm Clock](https://github.com/gon2gon2/pintos-kaist/wiki/Alarm-Clock)
@@ -15,3 +14,5 @@ Welcome to the pintos-kaist wiki!
 - [Denying Writed to Executables](https://github.com/gon2gon2/pintos-kaist/wiki/)
 - [Extend File Descriptor](https://github.com/gon2gon2/pintos-kaist/wiki/)
 ## Appendix
+- [Scheduling Algorithms](https://github.com/gon2gon2/pintos-kaist/wiki/Advanced-Scheduler)
+- [Scheduling Metrics](https://github.com/gon2gon2/pintos-kaist/wiki/scheduling-metrics)

@@ -1,0 +1,1 @@
+[동기화 관련](https://poalim.tistory.com/24?category=758538)

@@ -18,3 +18,4 @@ Welcome to the gon2gon2's pintos wiki!
 - [Scheduling Metrics](https://github.com/gon2gon2/pintos-kaist/wiki/scheduling-metrics)
 - [Synchronization](https://github.com/gon2gon2/pintos-kaist/wiki/Synchronization)
 - [Background](https://github.com/gon2gon2/pintos-kaist/wiki/Background-for-threads)
+- [What does the kernel Virtual Memory of each process contain?](https://stackoverflow.com/questions/2445242/what-does-the-kernel-virtual-memory-of-each-process-contain?noredirect=1&lq=1)
